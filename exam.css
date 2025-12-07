@@ -1,0 +1,302 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+v2.0 | 20110126
+License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+/* My work starts now */
+
+
+.container {
+    width: auto;
+}
+
+.flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hdcl {
+    width: 80%;
+    height: 60px;
+    margin: 0 auto;
+    background-color: whitesmoke;
+    border: 2px solid  lightgray;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.ulli {
+    margin-left: 20px;
+    margin-right: 10px;
+    font-family: sans-serif;
+}
+
+.navbr li {
+    display: flex;
+    align-items: center;
+    padding-right: 20px;
+    height: 60px;
+    border-right: 2px solid lightgray;
+}
+
+
+.imgI {
+    height: 60px;
+    width: 70px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+.navsearch {
+    border-radius: 40px 0 0 40px;
+    padding-left: 10px;
+    height: 30px;
+    background-color: white;
+    border-color: #a89d9d;
+    border: none;
+}
+
+.navsubmit {
+    height: 30px;
+    margin-right: 15px;
+    border: none;
+    cursor: pointer;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+
+
+/*Main start , Finishe the header */
+
+.mnimg{
+    width: 80%;
+    height: 450px;
+    margin: 0 auto;
+}
+
+.mnrbr {
+    display: flex;
+    align-items: center;
+    height: 40px;
+    background-color: #383636;
+    width: 80%;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+
+.mnrbr a {
+    text-decoration: none;
+    color: rgb(79, 121, 206);
+}
+
+.mnv {
+    font-size: 30px;
+    color: #156483;
+    margin-left: 10px;
+}
+
+.mnli {
+    margin-left: 10px;
+    color: white;
+}
+
+/* Main part one finished */
+/*Starting main part 2 */
+
+
+.mnbrII {
+    border: 2px solid rgba(196, 184, 196, 0.4);
+    height: 100px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.mnbrII a {
+    margin-right: 20px;
+    text-decoration: none;
+    font-size: 25px;
+    color: white;
+}
+
+.mnp {
+    color: rgb(194, 182, 182);
+    margin-left: 20px;
+    font-size: 35px;
+}
+
+.mnsp {
+    font-size: 45px;
+    color: #d4dfe4;
+}
+
+.mnbrIIpI{
+    height: 30px;
+    color: white;
+    border: 1px solid #4e88ae;
+    background-color: #4e88ae;
+    padding: 8px;
+    margin-right: 20px;
+}
+
+.mnbrIII {
+    height: 300px;
+    width: 80%;
+    border: 2px solid rgba(207, 198, 207, 0.4);
+    margin: 0 auto;
+}
+
+.rbr {
+    border-right: 2px solid rgba(207, 198, 207, 0.4);
+    margin-left: 10px;
+}
+
+.mdconicon {
+    height: 30px;
+    width: 30px;
+}
+
+.mdconph {
+    height: 150px;
+    width: 200px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.middlecon {
+    display: flex;
+    align-items: center;
+}
+
+.middlecon h3 {
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.midcon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.bt-click {
+    width: 65%;
+    height: auto;
+    background-color: #349eef;
+    padding: 8px;
+    text-align: center;
+}
+
+.midcon p {
+    margin-left: 10px;
+}
+
+.midcon a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Main part part 3 start */
+
+.lastcon {
+    width: 80%;
+    height: 50px;
+    background-color: whitesmoke;
+    border-right: 2px solid rgba(207, 198, 207, 0.4);
+    border-left: 2px solid rgba(207, 198, 207, 0.4);
+    border-bottom: 2px solid rgba(207, 198, 207, 0.4);
+    margin: 0 auto;
+    margin-bottom: 35px;
+}
+
+/* Mainer done - footer starting */
+
+.mainfooter {
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+.footerflex {
+    display: flex;
+    flex-direction: table-row;
+    justify-content: space-between;
+}
+
+.ftpr h4 {
+    margin-bottom: 20px;
+}
+
+.fterh4 {
+    display: flex;
+    flex-wrap: wrap;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #5d6569;
+}
+
+.ftpr ul li {
+    color: #5d6569;
+    margin-bottom: 10px;
+}
+
+.endspace{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+.footerend{
+    border-bottom: 3px solid rgba(207, 198, 207, 0.4);
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.lnkcopy {
+    font-size: small;
+    color: #8f9395;
+}
